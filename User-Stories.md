@@ -9,6 +9,6 @@ Som användare vill jag kunna ... för att ...
 
 # Sprint 2
 
+- Som användare vill jag kunna tumma upp / ned användare för att gå vidare med matchningen
 - Som användare vill jag kunna skicka PM/chatt till andra för komma i kontakt med dom
 - Som användare vill jag kunna spara användare i en favoritlista för att kontakta dom senare
-- Som användare vill jag kunna tumma upp / ned användare för att gå vidare med matchningen
