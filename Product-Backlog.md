@@ -12,7 +12,6 @@ Som användare vill jag kunna ... för att ...
 - Som användare vill jag kunna ha 10 sek på mig att bestämma mig om profilen är intressant så att jag sparar tid.
 - Som användare vill jag kunna tumma upp / ned användare för att gå vidare med matchningen
 - Som användare vill jag kunna skicka PM/chatt till andra för komma i kontakt med dom
-- Som användare vill jag kunna spara användare i en favoritlista för att kontakta dom senare
 - Som användare vill jag kunna blockera/rapportera profiler för att undvika svindlare.
 
 Processförbättring
