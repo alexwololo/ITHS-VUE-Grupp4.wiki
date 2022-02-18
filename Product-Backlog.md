@@ -12,7 +12,7 @@ Som användare vill jag kunna ... för att ...
 - Som användare vill jag kunna ha 10 sek på mig att bestämma mig om profilen är intressant så att jag sparar tid.
 - Som användare vill jag kunna tumma upp / ned användare för att gå vidare med matchningen
 - Som användare vill jag kunna skicka PM/chatt till andra för komma i kontakt med dom
-- Som användare vill jag kunna blockera/rapportera profiler för att undvika svindlare.
+- Som användare vill jag kunna blockera profiler för att undvika svindlare.
 
 Processförbättring
 - Som utvecklare vill jag parprogrammera för att effektivisera arbetet.
